@@ -1,0 +1,6 @@
+[package]
+name = "csv_processor_using_rust_and_python"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
